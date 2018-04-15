@@ -42,4 +42,5 @@ There is a FPGA which drive both ADC and DAC. The FPGA part written in verilog-A
 ![photo_beagleSDR](https://github.com/mhe747/sumpx15/blob/master/QuickStart/Xilinx_Bitfile.png)
 ![photo_beagleSDR](https://github.com/mhe747/sumpx15/blob/master/QuickStart/Xilinx_JTAG.png)
 ![photo_beagleSDR](https://github.com/mhe747/sumpx15/blob/master/QuickStart/Sump_beagleSDR_Loopback_test_HW.jpg)
+![photo_beagleSDR](https://github.com/mhe747/sumpx15/blob/master/QuickStart/Sump_beagleSDR_Loopback_verilogA.png)
 ![photo_beagleSDR](https://github.com/mhe747/sumpx15/blob/master/QuickStart/Sump_beagleSDR_Loopback_test_SW.png)
