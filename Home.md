@@ -9,7 +9,7 @@ ___** Logic Anaylzer with Wave Generator - BeagleSDR / Beagleboard-x15 **___
 The most spectacular project now in my hands.
 
 The idea is to port the SUMP project to Beagleboard-x15, because of its popularity.
-Although there are now several open source logic analyzer clients that speak the SUMP protocol as the most popular open logic analyzer protocol currently in use, the ideal logic analyzer client would be something that compiled cross-platform using Swing library, usable from Linux or Windows in same time.
+Although there are now several open source logic analyzer clients that speak the SUMP protocol as the most popular open logic analyzer protocol currently in use, the ideal logic analyzer client would be something that compiled on any platform usable from Linux to Windows in same time.
 
 How to setup Java in Beagleboard-x15 ?
  
@@ -19,7 +19,7 @@ How to setup Java in Beagleboard-x15 ?
 The SUMP client software is the original client for the SUMP logic analyzer core. 
 It’s written in Java, and nowadays there’s version for most platforms, especially for Beagleboard-x15.
 It is in semi-active development in various corners of the web.
-It uses the Java framework, however it also needs rxtx serial port library, which is another challenge.
+It uses the Java framework, however it also needs Java Swing and rxtx serial port library, which is another challenge.
 So, I only did experimentations on Windows, knowing it should be one day runnable natively on Beagleboard-x15.
 
 ------
