@@ -20,7 +20,7 @@ The SUMP client software is the original client for the SUMP logic analyzer core
 It’s written in Java, and nowadays there’s version for most platforms, especially for Beagleboard-x15.
 It is in semi-active development in various corners of the web.
 It uses the Java framework, however it also needs Java Swing and rxtx serial port library, which is another challenge.
-So, I only did experimentations on Windows, knowing it should be one day runnable natively on Beagleboard-x15.
+So, I only did experimentations on Windows, knowing it should be one day runnable natively on Beagleboard-x15. If you run SUMP on Beagleboard-x15, you can use its UART9 which is connected to the BeagleSDR through port P17, so you don't need an external UART converter.
 
 ------
 ## BeagleSDR
